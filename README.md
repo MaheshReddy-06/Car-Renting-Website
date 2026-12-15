@@ -1,4 +1,4 @@
-# 🚗 CAR RENTING WEBSITE
+# 🚗 LUXURY CARS RENTING WEBSITE
 
 A modern and responsive **Car Renting Website** designed using **HTML, CSS, and JavaScript**. This project provides a simple and user-friendly interface for browsing and exploring rental cars.
 
